@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Projet JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>PROJET JAVASCRIPT</h1>
+
+<div class="menu">
+  <button onclick="show('calc')" class="btn green">CALCULATRICE</button>
+  <button onclick="show('fact')" class="btn yellow">FACTORIELLE</button>
+  <button onclick="show('prime')" class="btn orange">NOMBRE PREMIER</button>
+</div>
+
+<div class="menu center">
+  <button onclick="show('game')" class="btn blue">JEU DE HASARD</button>
+</div>
+
+<!-- CALCULATRICE -->
+<div id="calc" class="box hidden">
+  <h2>Calculatrice</h2>
+  <input id="a" type="number">
+  <input id="b" type="number"><br><br>
+  <button onclick="calcul('+')">+</button>
+  <button onclick="calcul('-')">-</button>
+  <button onclick="calcul('*')">*</button>
+  <button onclick="calcul('/')">/</button>
+  <p id="resCalc"></p>
+</div>
+
+<!-- FACTORIELLE -->
+<div id="fact" class="box hidden">
+  <h2>Factorielle</h2>
+  <input id="factN" type="number">
+  <button onclick="factorielle()">Calculer</button>
+  <p id="resFact"></p>
+</div>
+
+<!-- NOMBRE PREMIER -->
+<div id="prime" class="box hidden">
+  <h2>Nombre Premier</h2>
+  <input id="primeN" type="number">
+  <button onclick="verifierPremier()">Vérifier</button>
+  <p id="resPrime"></p>
+</div>
+
+<!-- JEU DE HASARD -->
+<div id="game" class="box hidden">
+  <h2>Jeu de hasard (1 à 10)</h2>
+  <input id="gameN" type="number">
+  <button onclick="jouer()">Jouer</button>
+  <p id="resGame"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

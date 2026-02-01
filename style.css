@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin: 30px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px;
+}
+
+.menu.center {
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 12px 18px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.green { background: #1faa00; }
+.yellow { background: #ffe600; color: black; }
+.orange { background: #ff9800; }
+.blue { background: #00bcd4; }
+
+.box {
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+}
